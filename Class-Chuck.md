@@ -31,8 +31,6 @@ The `Chuck` class in the "chuck.php" file is designed for text manipulation, spe
    - **Parameters:** 
      - `$email` (string): The email to be processed.
 
-
-
 #### Method: `integer_to_roman($integer)`
    - **Purpose:** Converts an integer to its Roman numeral representation.
    - **Parameters:**
@@ -69,19 +67,5 @@ The `Chuck` class in the "chuck.php" file is designed for text manipulation, spe
       - `$tel` (string): The telephone number to be processed.
     - **Returns:** A sanitized and escaped telephone number. If the number is not valid, it returns an empty string.
 
-#### Method: `esc_tel($tel)`
-    - **Purpose:** Prints a sanitized and escaped telephone number.
-    - **Parameters:**
-      - `$tel` (string): The telephone number to be processed.
 
-#### Method: `get_upper($text)`
-    - **Purpose:** Converts a given string to uppercase.
-    - **Parameters:**
-      - `$text` (string): The text to be converted.
-    - **Returns:** The given string converted to uppercase.
-
-#### Method: `upper($text)`
-    - **Purpose:** Prints the given string in uppercase.
-    - **Parameters:**
-      - `$text` (string): The text to be converted.
 
