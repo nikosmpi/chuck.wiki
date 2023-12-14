@@ -1,6 +1,6 @@
-This boilerplate theme can also implement various small Svelte widgets. All you need to do is place a div at the location where you want it to be applied with a unique class so that it can be recognized.
+his boilerplate theme can also implement various small Svelte widgets. To do this, simply place a div in the desired location and assign it a unique class for easy identification.
 
-Next, we create a new folder in the directory wp-content\themes\chuck\assets\source-js\scripts with the name of the widget (e.g., weather). In this folder, we create a file named index.js and write the following code:
+Next, create a new folder in the directory wp-content/themes/chuck/assets/source-js/scripts and name it after the widget (e.g., 'weather'). In this folder, create a file named index.js and input the following code:
 
 ```
 import App from './App.svelte';
@@ -12,7 +12,7 @@ window.addEventListener('DOMContentLoaded', () => {
 	});
 });
 ```
-Where 'svelte-app' will be, place the unique class of the div you created. Also, you will create another file named App.svelte, inside which you will start the application - widget. Below, we see an example where in the style we can use SCSS.
+In the location where 'svelte-app' is referenced, substitute it with the unique class name of the div you've created. Additionally, you need to create another file named 'App.svelte'. This file will serve as the starting point for your application or widget. Below is an example demonstrating how SCSS can be utilized within the style section.
 
 ```
 <script>
