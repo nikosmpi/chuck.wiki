@@ -1,8 +1,5 @@
 ### Documentation for `Chuck` PHP Class
 
-#### Overview
-The `Chuck` class in the "chuck.php" file is designed for text manipulation, specifically for converting Greek text to its phonetic equivalent in Latin characters, known as "Greeklish".
-
 #### Method: `greeklish($text)`
 - **Purpose:** Converts Greek characters in a given string to their corresponding "Greeklish" representations.
 - **Parameters:** 
