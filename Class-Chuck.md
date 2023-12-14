@@ -159,3 +159,30 @@ The `Chuck` class in the "chuck.php" file is designed for text manipulation, spe
    - **Parameters:**
       - `$image_id` (int|string): The ID or path of the image.
 
+#### Method: `get_bem($base, $element = '', $modifiers = [])`
+    - **Purpose:** Constructs a BEM (Block Element Modifier) class name string based on provided parameters.
+    - **Parameters:**
+      - `$base` (string): The base of the BEM class name.
+      - `$element` (string): The element part of the BEM class name. (Optional)
+      - `$modifiers` (array): An array of modifiers to apply to the BEM class name. (Optional)
+    - **Returns:** A string representing the complete BEM class name.
+
+#### Method: `bem($base, $element = '', $modifiers = [])`
+    - **Purpose:** Prints a BEM (Block Element Modifier) class name based on provided parameters.
+    - **Parameters:**
+      - `$base` (string): The base of the BEM class name.
+      - `$element` (string): The element part of the BEM class name. (Optional)
+      - `$modifiers` (array): An array of modifiers to apply to the BEM class name. (Optional)
+
+#### Method: `time_without_seconds($time)`
+    - **Purpose:** Formats a time string to exclude seconds.
+    - **Parameters:**
+      - `$time` (string): The time in 'HH:MM:SS' format or similar.
+    - **Returns:** The time in 'HH:MM' format, or the original string if formatting is not applicable.
+
+#### Method: `date_greek($date, $format)`
+    - **Purpose:** Formats a date into a specified format and translates it into Greek.
+    - **Parameters:**
+      - `$date` (string): The date in a format recognized by PHP's `strtotime()`.
+      - `$format` (string): The format to which the date should be converted, following PHP's date format standards.
+    - **Returns:** The formatted date in Greek.
