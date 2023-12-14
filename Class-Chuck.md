@@ -43,3 +43,37 @@ echo $greeklish_text; // Outputs the converted text
    - **Purpose:** Prints a sanitized and escaped email.
    - **Parameters:** 
      - `$email` (string): The email to be processed.
+
+
+
+#### Method: `integer_to_roman($integer)`
+   - **Purpose:** Converts an integer to its Roman numeral representation.
+   - **Parameters:**
+     - `$integer` (int): The integer to be converted.
+   - **Returns:** A string representing the Roman numeral equivalent of the given integer.
+
+#### Method: `greek_month($m)`
+   - **Purpose:** Converts a numeric month to its Greek name equivalent.
+   - **Parameters:**
+     - `$m` (int): The numeric representation of the month (0-11).
+   - **Returns:** The Greek name of the month.
+
+#### Method: `greek_day($d)`
+   - **Purpose:** Converts a numeric day of the week to its Greek name equivalent.
+   - **Parameters:**
+     - `$d` (int): The numeric representation of the day of the week (0-6, where 0 represents Monday).
+   - **Returns:** The Greek name of the day.
+
+#### Method: `greek_date($date)`
+   - **Purpose:** Formats a given date into a Greek date string.
+   - **Parameters:**
+     - `$date` (string): The date in a format that can be understood by PHP's `strtotime()` function.
+   - **Returns:** A string representing the formatted date in Greek.
+
+#### Method: `time($time)`
+   - **Purpose:** Formats a time string by removing seconds.
+   - **Parameters:**
+     - `$time` (string): The time in 'HH:MM:SS' format.
+   - **Returns:** The time in 'HH:MM' format, or the original string if formatting is not possible.
+
+
