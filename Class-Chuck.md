@@ -27,59 +27,62 @@
      - `$email` (string): The email to be processed.
    - **Returns:** A sanitized and escaped email, or empty string if the email is not valid.
 
-#### Method: `esc_email($email)`
+#### Method: Print Escaped Email
+`esc_email($email)`
    - **Purpose:** Prints a sanitized and escaped email.
    - **Parameters:** 
      - `$email` (string): The email to be processed.
 
-#### Method: `integer_to_roman($integer)`
+#### Method: Get Roman Number From Integer
+`integer_to_roman($integer)`
    - **Purpose:** Converts an integer to its Roman numeral representation.
    - **Parameters:**
      - `$integer` (int): The integer to be converted.
    - **Returns:** A string representing the Roman numeral equivalent of the given integer.
 
-#### Method: `greek_month($m)`
+#### Method: Get Greek Month Text
+`greek_month($m)`
    - **Purpose:** Converts a numeric month to its Greek name equivalent.
    - **Parameters:**
      - `$m` (int): The numeric representation of the month (0-11).
    - **Returns:** The Greek name of the month.
 
-#### Method: `greek_day($d)`
+#### Method: Get Greek Day Text
+`greek_day($d)`
    - **Purpose:** Converts a numeric day of the week to its Greek name equivalent.
    - **Parameters:**
      - `$d` (int): The numeric representation of the day of the week (0-6, where 0 represents Monday).
    - **Returns:** The Greek name of the day.
 
-#### Method: `greek_date($date)`
+#### Method: Get Date To Greek
+`greek_date($date)`
    - **Purpose:** Formats a given date into a Greek date string.
    - **Parameters:**
      - `$date` (string): The date in a format that can be understood by PHP's `strtotime()` function.
    - **Returns:** A string representing the formatted date in Greek.
 
-#### Method: `time($time)`
-   - **Purpose:** Formats a time string by removing seconds.
-   - **Parameters:**
-     - `$time` (string): The time in 'HH:MM:SS' format.
-   - **Returns:** The time in 'HH:MM' format, or the original string if formatting is not possible.
-
-#### Method: `get_esc_tel($tel)`
+#### Method: Get Escaped Telephone
+`get_esc_tel($tel)`
    - **Purpose:** Sanitizes and escapes a telephone number.
    - **Parameters:**
      - `$tel` (string): The telephone number to be processed.
    - **Returns:** A sanitized and escaped telephone number. If the number is not valid, it returns an empty string.
 
-#### Method: `esc_tel($tel)`
+#### Method: Print Escaped Telephone
+`esc_tel($tel)`
    - **Purpose:** Prints a sanitized and escaped telephone number.
    - **Parameters:**
      - `$tel` (string): The telephone number to be processed.
 
-#### Method: `get_upper($text)`
+#### Method: Get String to Uppercase
+`get_upper($text)`
    - **Purpose:** Converts a given string to uppercase.
    - **Parameters:**
      - `$text` (string): The text to be converted.
    - **Returns:** The given string converted to uppercase.
 
-#### Method: `upper($text)`
+#### Method: Print String to Uppercase
+`upper($text)`
    - **Purpose:** Prints the given string in uppercase.
    - **Parameters:**
       - `$text` (string): The text to be converted.
@@ -97,7 +100,8 @@
       - `$element` (string): The name of the shortcode element.
       - `$attributes` (array): An associative array of attributes for the element. (Optional)
 
-#### Method: `get_element($element, $attributes = [], $content = '')`
+#### Method: Get Element
+`get_element($element, $attributes = [], $content = '')`
    - **Purpose:** Retrieves an HTML element with specified attributes and content.
    - **Parameters:**
       - `$element` (string): The tag name of the HTML element.
@@ -105,14 +109,16 @@
       - `$content` (string): The content to be enclosed within the element. (Optional)
    - **Returns:** A string representing the HTML element with the specified attributes and content.
 
-#### Method: `element($element, $attributes = [], $content = '')`
+#### Method: Print Element
+`element($element, $attributes = [], $content = '')`
    - **Purpose:** Prints an HTML element with specified attributes and content.
    - **Parameters:**
       - `$element` (string): The tag name of the HTML element.
       - `$attributes` (array): An associative array of attributes for the element. (Optional)
       - `$content` (string): The content to be enclosed within the element. (Optional)
 
-#### Method: `get_lazy($image_id, $size = 'thumbnail', $attr = '')`
+#### Method: Get Image Element with Lazy Load
+`get_lazy($image_id, $size = 'thumbnail', $attr = '')`
    - **Purpose:** Retrieves a lazy-loaded image with specified size and attributes.
    - **Parameters:**
       - `$image_id` (int|string): The ID or path of the image.
@@ -120,14 +126,16 @@
       - `$attr` (string|array): Additional attributes for the image tag. (Optional)
    - **Returns:** A string representing an HTML `img` element with lazy-loading attributes.
 
-#### Method: `lazy($image_id, $size = 'thumbnail', $attr = '')`
+#### Method: Print Image Element with Lazy Load
+`lazy($image_id, $size = 'thumbnail', $attr = '')`
    - **Purpose:** Prints a lazy-loaded image with specified size and attributes.
    - **Parameters:**
       - `$image_id` (int|string): The ID or path of the image.
       - `$size` (string): The size of the image (e.g., 'thumbnail', 'medium', 'large'). Default is 'thumbnail'.
       - `$attr` (string|array): Additional attributes for the image tag. (Optional)
 
-#### Method: `get_image($image_id, $size = 'thumbnail', $attr = '')`
+#### Method: Get Image Element
+`get_image($image_id, $size = 'thumbnail', $attr = '')`
    - **Purpose:** Retrieves an image with specified size and attributes.
    - **Parameters:**
       - `$image_id` (int|string): The ID or path of the image.
@@ -135,7 +143,8 @@
       - `$attr` (string|array): Additional attributes for the image tag. (Optional)
    - **Returns:** A string representing an HTML `img` element.
 
-#### Method: `image($image_id, $size = 'thumbnail', $attr = '')`
+#### Method: Print Image Element
+`image($image_id, $size = 'thumbnail', $attr = '')`
    - **Purpose:** Prints an image with specified size and attributes.
    - **Parameters:**
       - `$image_id` (int|string): The ID or path of the image.
