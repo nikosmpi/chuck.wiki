@@ -140,3 +140,22 @@ The `Chuck` class in the "chuck.php" file is designed for text manipulation, spe
       - `$image_id` (int|string): The ID or path of the image.
       - `$size` (string): The size of the image (e.g., 'thumbnail', 'medium', 'large'). Default is 'thumbnail'.
       - `$attr` (string|array): Additional attributes for the image tag. (Optional)
+
+#### Method: `get_src($image_id, $size = 'thumbnail')`
+   - **Purpose:** Retrieves the source URL of an image with a specified size.
+   - **Parameters:**
+      - `$image_id` (int|string): The ID or path of the image.
+      - `$size` (string): The size of the image (e.g., 'thumbnail', 'medium', 'large'). Default is 'thumbnail'.
+   - **Returns:** A string representing the source URL of the specified image.
+
+#### Method: `get_img_alt($image_id)`
+   - **Purpose:** Retrieves the alternative text (alt text) for an image.
+   - **Parameters:**
+      - `$image_id` (int|string): The ID or path of the image.
+   - **Returns:** A string representing the alt text of the image. If no alt text is found, returns an empty string.
+
+#### Method: `img_alt($image_id)`
+   - **Purpose:** Prints the alternative text (alt text) for an image.
+   - **Parameters:**
+      - `$image_id` (int|string): The ID or path of the image.
+
