@@ -61,8 +61,9 @@ The `Chuck` class in the "chuck.php" file is designed for text manipulation, spe
      - `$time` (string): The time in 'HH:MM:SS' format.
    - **Returns:** The time in 'HH:MM' format, or the original string if formatting is not possible.
 
-
-
-αδασασ
-
-
+#### Method: `get_esc_tel($tel)`
+αα
+ - **Purpose:** Sanitizes and escapes a telephone number.
+    - **Parameters:**
+      - `$tel` (string): The telephone number to be processed.
+    - **Returns:** A sanitized and escaped telephone number. If the number is not valid, it returns an empty string.
