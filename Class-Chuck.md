@@ -61,22 +61,8 @@ The `Chuck` class in the "chuck.php" file is designed for text manipulation, spe
      - `$time` (string): The time in 'HH:MM:SS' format.
    - **Returns:** The time in 'HH:MM' format, or the original string if formatting is not possible.
 
-#### Method: `esc_tel($tel)`
-    - **Purpose:** Prints a sanitized and escaped telephone number.
-    - **Parameters:**
-      - `$tel` (string): The telephone number to be processed.
-
-#### Method: `get_upper($text)`
-    - **Purpose:** Converts a given string to uppercase.
-    - **Parameters:**
-      - `$text` (string): The text to be converted.
-    - **Returns:** The given string converted to uppercase.
-
-#### Method: `upper($text)`
-    - **Purpose:** Prints the given string in uppercase.
-    - **Parameters:**
-      - `$text` (string): The text to be converted.
 
 
+αδασασ
 
 
