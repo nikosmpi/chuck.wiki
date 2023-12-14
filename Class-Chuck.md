@@ -7,18 +7,21 @@
   - `$text` (string): The Greek text to be converted.
 - **Returns:** A string where the Greek characters have been replaced with their "Greeklish" equivalents.
 
-#### Method: `get_svg($filename)`
+#### Method: Get SVG
+`get_svg($filename)`
    - **Purpose:** Loads and returns SVG files from the resource directory.
    - **Parameters:** 
      - `$filename` (string): The name of the SVG file.
    - **Returns:** The content of the SVG file.
 
-#### Method: `svg($filename)`
+#### Method: Print SVG
+`svg($filename)`
    - **Purpose:** Prints the content of an SVG file.
    - **Parameters:** 
      - `$filename` (string): The name of the SVG file.
 
-#### Method: `get_esc_email($email)`
+#### Method: Get Escaped Email
+`get_esc_email($email)`
    - **Purpose:** Returns a sanitized and escaped email if it is valid.
    - **Parameters:** 
      - `$email` (string): The email to be processed.
