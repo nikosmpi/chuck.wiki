@@ -111,3 +111,32 @@ The `Chuck` class in the "chuck.php" file is designed for text manipulation, spe
       - `$attributes` (array): An associative array of attributes for the element. (Optional)
       - `$content` (string): The content to be enclosed within the element. (Optional)
 
+#### Method: `get_lazy($image_id, $size = 'thumbnail', $attr = '')`
+   - **Purpose:** Retrieves a lazy-loaded image with specified size and attributes.
+   - **Parameters:**
+      - `$image_id` (int|string): The ID or path of the image.
+      - `$size` (string): The size of the image (e.g., 'thumbnail', 'medium', 'large'). Default is 'thumbnail'.
+      - `$attr` (string|array): Additional attributes for the image tag. (Optional)
+   - **Returns:** A string representing an HTML `img` element with lazy-loading attributes.
+
+#### Method: `lazy($image_id, $size = 'thumbnail', $attr = '')`
+   - **Purpose:** Prints a lazy-loaded image with specified size and attributes.
+   - **Parameters:**
+      - `$image_id` (int|string): The ID or path of the image.
+      - `$size` (string): The size of the image (e.g., 'thumbnail', 'medium', 'large'). Default is 'thumbnail'.
+      - `$attr` (string|array): Additional attributes for the image tag. (Optional)
+
+#### Method: `get_image($image_id, $size = 'thumbnail', $attr = '')`
+   - **Purpose:** Retrieves an image with specified size and attributes.
+   - **Parameters:**
+      - `$image_id` (int|string): The ID or path of the image.
+      - `$size` (string): The size of the image (e.g., 'thumbnail', 'medium', 'large'). Default is 'thumbnail'.
+      - `$attr` (string|array): Additional attributes for the image tag. (Optional)
+   - **Returns:** A string representing an HTML `img` element.
+
+#### Method: `image($image_id, $size = 'thumbnail', $attr = '')`
+   - **Purpose:** Prints an image with specified size and attributes.
+   - **Parameters:**
+      - `$image_id` (int|string): The ID or path of the image.
+      - `$size` (string): The size of the image (e.g., 'thumbnail', 'medium', 'large'). Default is 'thumbnail'.
+      - `$attr` (string|array): Additional attributes for the image tag. (Optional)
