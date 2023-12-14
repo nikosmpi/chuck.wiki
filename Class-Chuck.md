@@ -82,3 +82,32 @@ The `Chuck` class in the "chuck.php" file is designed for text manipulation, spe
    - **Purpose:** Prints the given string in uppercase.
    - **Parameters:**
       - `$text` (string): The text to be converted.
+
+#### Method: `get_sc_element($element, $attributes = [])`
+   - **Purpose:** Retrieves a shortcode element with specified attributes.
+   - **Parameters:**
+      - `$element` (string): The name of the shortcode element.
+      - `$attributes` (array): An associative array of attributes for the element. (Optional)
+   - **Returns:** A string representing the rendered shortcode element with the specified attributes.
+
+#### Method: `sc_element($element, $attributes = [])`
+   - **Purpose:** Prints a shortcode element with specified attributes.
+   - **Parameters:**
+      - `$element` (string): The name of the shortcode element.
+      - `$attributes` (array): An associative array of attributes for the element. (Optional)
+
+#### Method: `get_element($element, $attributes = [], $content = '')`
+   - **Purpose:** Retrieves an HTML element with specified attributes and content.
+   - **Parameters:**
+      - `$element` (string): The tag name of the HTML element.
+      - `$attributes` (array): An associative array of attributes for the element. (Optional)
+      - `$content` (string): The content to be enclosed within the element. (Optional)
+   - **Returns:** A string representing the HTML element with the specified attributes and content.
+
+#### Method: `element($element, $attributes = [], $content = '')`
+   - **Purpose:** Prints an HTML element with specified attributes and content.
+   - **Parameters:**
+      - `$element` (string): The tag name of the HTML element.
+      - `$attributes` (array): An associative array of attributes for the element. (Optional)
+      - `$content` (string): The content to be enclosed within the element. (Optional)
+
