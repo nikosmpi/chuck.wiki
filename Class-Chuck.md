@@ -1,6 +1,7 @@
 ### Documentation for `Chuck` PHP Class
 
-#### Method: `greeklish($text)`
+#### Method: Greeklish
+`greeklish($text)`
 - **Purpose:** Converts Greek characters in a given string to their corresponding "Greeklish" representations.
 - **Parameters:** 
   - `$text` (string): The Greek text to be converted.
