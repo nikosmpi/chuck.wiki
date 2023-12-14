@@ -9,19 +9,6 @@ The `Chuck` class in the "chuck.php" file is designed for text manipulation, spe
   - `$text` (string): The Greek text to be converted.
 - **Returns:** A string where the Greek characters have been replaced with their "Greeklish" equivalents.
 
-#### Usage Example
-```php
-include 'chuck.php';
-
-// Sample Greek text
-$greek_text = 'Κάποιο ελληνικό κείμενο';
-
-// Convert to Greeklish
-$greeklish_text = Chuck::greeklish($greek_text);
-
-echo $greeklish_text; // Outputs the converted text
-```
-
 #### Method: `get_svg($filename)`
    - **Purpose:** Loads and returns SVG files from the resource directory.
    - **Parameters:** 
@@ -76,4 +63,25 @@ echo $greeklish_text; // Outputs the converted text
      - `$time` (string): The time in 'HH:MM:SS' format.
    - **Returns:** The time in 'HH:MM' format, or the original string if formatting is not possible.
 
+#### Method: `get_esc_tel($tel)`
+    - **Purpose:** Sanitizes and escapes a telephone number.
+    - **Parameters:**
+      - `$tel` (string): The telephone number to be processed.
+    - **Returns:** A sanitized and escaped telephone number. If the number is not valid, it returns an empty string.
+
+#### Method: `esc_tel($tel)`
+    - **Purpose:** Prints a sanitized and escaped telephone number.
+    - **Parameters:**
+      - `$tel` (string): The telephone number to be processed.
+
+#### Method: `get_upper($text)`
+    - **Purpose:** Converts a given string to uppercase.
+    - **Parameters:**
+      - `$text` (string): The text to be converted.
+    - **Returns:** The given string converted to uppercase.
+
+#### Method: `upper($text)`
+    - **Purpose:** Prints the given string in uppercase.
+    - **Parameters:**
+      - `$text` (string): The text to be converted.
 
