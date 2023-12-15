@@ -16,27 +16,27 @@ In the location where 'svelte-app' is referenced, substitute it with the unique 
 
 ```
 <script>
-	const text1 = 'HELLO';
-	const text2 = 'WORLD';
+  const text1 = 'HELLO';
+  const text2 = 'WORLD';
 </script>
 
 <main>
-	<span>
-		{text1}
-	</span>
-	<div>
-		{text2}
-	</div>
+  <span>
+    {text1}
+  </span>
+  <div>
+    {text2}
+  </div>
 </main>
 
 <style lang="scss">
-	main {
-		span {
-			color: red;
-		}
-		div {
-			color: blue;
-		}
-	}
+  main {
+    span {
+      color: red;
+    }
+    div {
+      color: blue;
+    }
+  }
 </style>
 ```
