@@ -19,7 +19,6 @@ In the location where 'svelte-app' is referenced, substitute it with the unique 
   const text1 = 'HELLO';
   const text2 = 'WORLD';
 </script>
-
 <main>
   <span>
     {text1}
@@ -28,7 +27,6 @@ In the location where 'svelte-app' is referenced, substitute it with the unique 
     {text2}
   </div>
 </main>
-
 <style lang="scss">
   main {
     span {
