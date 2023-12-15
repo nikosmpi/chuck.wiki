@@ -1,4 +1,4 @@
-his boilerplate theme can also implement various small Svelte widgets. To do this, simply place a div in the desired location and assign it a unique class for easy identification.
+This boilerplate theme can also implement various small Svelte widgets. To do this, simply place a div in the desired location and assign it a unique class for easy identification.
 
 Next, create a new folder in the directory wp-content/themes/chuck/assets/source-js/scripts and name it after the widget (e.g., 'weather'). In this folder, create a file named index.js and input the following code:
 
