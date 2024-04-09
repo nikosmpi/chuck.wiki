@@ -9,6 +9,9 @@ window.addEventListener('DOMContentLoaded', () => {
 	const getSvelteAppElement = document.querySelector('.svelte-app');
 	const app = new App({
 		target: getSvelteAppElement,
+                props: {
+                    name: 'Hello world'
+                }
 	});
 });
 ```
@@ -16,7 +19,7 @@ In the location where 'svelte-app' is referenced, substitute it with the unique 
 
 ```
 <script>
-  const text1 = 'HELLO';
+  let text1 = 'HELLO';
   const text2 = 'WORLD';
 </script>
 <main>
